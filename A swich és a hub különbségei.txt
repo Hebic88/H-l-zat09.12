@@ -1,0 +1,47 @@
+1. Működési elv:
+
+Hub: Az összes beérkező adatcsomagot egyszerre továbbítja az összes portjára, függetlenül attól, hogy ki a címzett. Ezért minden eszköz minden más eszköztől kap adatokat.
+
+Switch: Az adatokat intelligensen csak a megfelelő címzett eszközre küldi, figyelembe véve a MAC-címeket, tehát csak a címzett eszköz kapja meg a számára szánt adatokat.
+
+2. Teljesítmény:
+
+Hub: A sávszélesség megoszlik az összes csatlakoztatott eszköz között, így ha több eszköz is aktívan használja a hálózatot, az csökkentheti a teljesítményt.
+
+Switch: Mivel a switch a megfelelő címzettnek küldi az adatokat, nem osztja meg a sávszélességet, így hatékonyabb adatátvitelt biztosít.
+
+3. Hálózati forgalom kezelése:
+
+Hub: Mivel minden eszköz mindent megkap, gyakori a hálózati ütközés (collision), ami a teljesítmény csökkenéséhez vezethet.
+
+Switch: Minimalizálja a hálózati ütközéseket, mivel csak a címzett eszközzel kommunikál.
+
+4. Csatlakoztatott eszközök azonosítása:
+
+Hub: Nincs tudomása arról, hogy melyik eszköz milyen IP-címmel vagy MAC-címmel rendelkezik.
+
+Switch: Azonosítja az eszközöket a MAC-címek alapján, és a címzettnek megfelelően továbbítja az adatokat.
+
+5. Intelligenciája:
+
+Hub: Passzív eszköz, nem végez semmilyen intelligens adatkezelést.
+
+Switch: Aktív eszköz, mivel képes az adatokat csak a megfelelő portokra irányítani.
+
+6. Hálózati réteg:
+
+Hub: A fizikai réteg (Layer 1) eszköze, tehát csak a bitek szintjén működik.
+
+Switch: A link réteg (Layer 2) eszköze, mivel képes a MAC-címek alapján dönteni a forgalom irányításáról.
+
+7. Költség:
+
+Hub: Általában olcsóbb, mivel egyszerűbb eszköz.
+
+Switch: Drágább, mivel összetettebb funkciókat lát el.
+
+8. Hálózati biztonság:
+
+Hub: Mivel minden adatot minden eszköz megkap, könnyebben lehallgatható a forgalom.
+
+Switch: A forgalom csak a címzett eszközhöz jut el, így biztonságosabb.
